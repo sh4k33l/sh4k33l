@@ -76,11 +76,11 @@ I'm a Tier II technical support specialist. I have worked with WordPress since 2
 <!-- Updated daily by .github/workflows/blog-posts.yml -->
 
 <!-- BLOG-POST-LIST:START -->
+- [Core Web Vitals WordPress Guide: How to Pass LCP, INP and CLS](https://howtowp.com/core-web-vitals-wordpress/)
+- [WordPress Maintenance Cost in 2026: What You Will Really Pay](https://howtowp.com/wordpress-maintenance-cost/)
+- [Hacked WordPress Site? What to Do First and How to Clean It](https://howtowp.com/hacked-wordpress-site/)
 - [How to Add an Image Caption in WordPress &lpar;Block Editor, Gallery and Classic&rpar;](https://howtowp.com/wordpress-image-caption/)
 - [WordPress Plugin Not Working? 11 Causes and How to Fix Each](https://howtowp.com/wordpress-plugin-not-working/)
-- [How to Add an Admin User in WordPress &lpar;Without Sharing Your Password&rpar;](https://howtowp.com/add-admin-user-wordpress/)
-- [Bluehost AI Builder Review: I Built a Booking App in One Prompt](https://howtowp.com/bluehost-ai-builder-review/)
-- [Did the November 2026 Core Update Hit Your WordPress Site? How to Check](https://howtowp.com/google-core-update-wordpress/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 GitHub activity
